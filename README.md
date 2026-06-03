@@ -22,5 +22,8 @@ Proyek ini dibangun menggunakan teknologi berikut:
 - **Analisis Sentimen**: Memproses data teks untuk mengidentifikasi kata kunci dominan terkait kondisi emosional pengguna.
 - **Dashboard Interaktif**: Menyajikan hasil analisis secara visual agar mudah diinterpretasikan oleh pengguna.
 
+## Link Dashboard
+https://emovision-capstone.streamlit.app/ 
+
 ## Kontribusi
 Proyek ini dikembangkan sebagai bagian dari Capstone Project Coding Camp powered by DBS 2026.
